@@ -1,0 +1,12 @@
+C:\Users\doant\source\repos\Day2LabVD\obj\Debug\Day2LabVD.csproj.AssemblyReference.cache
+C:\Users\doant\source\repos\Day2LabVD\obj\Debug\Day2LabVD.Form1.resources
+C:\Users\doant\source\repos\Day2LabVD\obj\Debug\Day2LabVD.Form2.resources
+C:\Users\doant\source\repos\Day2LabVD\obj\Debug\Day2LabVD.Properties.Resources.resources
+C:\Users\doant\source\repos\Day2LabVD\obj\Debug\Day2LabVD.csproj.GenerateResource.cache
+C:\Users\doant\source\repos\Day2LabVD\obj\Debug\Day2LabVD.csproj.CoreCompileInputs.cache
+C:\Users\doant\source\repos\Day2LabVD\bin\Debug\Day2LabVD.exe.config
+C:\Users\doant\source\repos\Day2LabVD\bin\Debug\Day2LabVD.exe
+C:\Users\doant\source\repos\Day2LabVD\bin\Debug\Day2LabVD.pdb
+C:\Users\doant\source\repos\Day2LabVD\obj\Debug\Day2LabVD.exe
+C:\Users\doant\source\repos\Day2LabVD\obj\Debug\Day2LabVD.pdb
+C:\Users\doant\source\repos\Day2LabVD\obj\Debug\Day2LabVD.exe.config

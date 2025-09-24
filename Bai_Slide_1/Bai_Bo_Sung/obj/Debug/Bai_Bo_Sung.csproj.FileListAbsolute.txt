@@ -1,0 +1,7 @@
+C:\Users\doant\source\repos\Bai_Slide_1\Bai_Bo_Sung\obj\Debug\Bai_Bo_Sung.csproj.AssemblyReference.cache
+C:\Users\doant\source\repos\Bai_Slide_1\Bai_Bo_Sung\obj\Debug\Bai_Bo_Sung.csproj.CoreCompileInputs.cache
+C:\Users\doant\source\repos\Bai_Slide_1\Bai_Bo_Sung\bin\Debug\Bai_Bo_Sung.exe.config
+C:\Users\doant\source\repos\Bai_Slide_1\Bai_Bo_Sung\bin\Debug\Bai_Bo_Sung.exe
+C:\Users\doant\source\repos\Bai_Slide_1\Bai_Bo_Sung\bin\Debug\Bai_Bo_Sung.pdb
+C:\Users\doant\source\repos\Bai_Slide_1\Bai_Bo_Sung\obj\Debug\Bai_Bo_Sung.exe
+C:\Users\doant\source\repos\Bai_Slide_1\Bai_Bo_Sung\obj\Debug\Bai_Bo_Sung.pdb

@@ -1,0 +1,8 @@
+C:\Users\doant\source\repos\Bai_TH_1\Bai_TH_1\bin\Debug\Bai_TH_1.exe.config
+C:\Users\doant\source\repos\Bai_TH_1\Bai_TH_1\bin\Debug\Bai_TH_1.exe
+C:\Users\doant\source\repos\Bai_TH_1\Bai_TH_1\bin\Debug\Bai_TH_1.pdb
+C:\Users\doant\source\repos\Bai_TH_1\Bai_TH_1\obj\Debug\Bai_TH_1.csproj.AssemblyReference.cache
+C:\Users\doant\source\repos\Bai_TH_1\Bai_TH_1\obj\Debug\Bai_TH_1.csproj.CoreCompileInputs.cache
+C:\Users\doant\source\repos\Bai_TH_1\Bai_TH_1\obj\Debug\Bai_TH_1.exe
+C:\Users\doant\source\repos\Bai_TH_1\Bai_TH_1\obj\Debug\Bai_TH_1.pdb
+C:\Users\doant\source\repos\Bai_TH_1\Bai_TH_1\obj\Debug\Bai_TH_1.exe.config

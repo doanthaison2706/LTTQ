@@ -1,0 +1,10 @@
+C:\Users\doant\source\repos\Bai_TH_1\Bai_TH_2\obj\Debug\Bai_TH_2.csproj.AssemblyReference.cache
+C:\Users\doant\source\repos\Bai_TH_1\Bai_TH_2\obj\Debug\Bai_TH_2.Form1.resources
+C:\Users\doant\source\repos\Bai_TH_1\Bai_TH_2\obj\Debug\Bai_TH_2.Properties.Resources.resources
+C:\Users\doant\source\repos\Bai_TH_1\Bai_TH_2\obj\Debug\Bai_TH_2.csproj.GenerateResource.cache
+C:\Users\doant\source\repos\Bai_TH_1\Bai_TH_2\obj\Debug\Bai_TH_2.csproj.CoreCompileInputs.cache
+C:\Users\doant\source\repos\Bai_TH_1\Bai_TH_2\bin\Debug\Bai_TH_2.exe.config
+C:\Users\doant\source\repos\Bai_TH_1\Bai_TH_2\bin\Debug\Bai_TH_2.exe
+C:\Users\doant\source\repos\Bai_TH_1\Bai_TH_2\bin\Debug\Bai_TH_2.pdb
+C:\Users\doant\source\repos\Bai_TH_1\Bai_TH_2\obj\Debug\Bai_TH_2.exe
+C:\Users\doant\source\repos\Bai_TH_1\Bai_TH_2\obj\Debug\Bai_TH_2.pdb

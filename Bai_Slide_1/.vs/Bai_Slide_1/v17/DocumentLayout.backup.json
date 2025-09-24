@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\doant\\source\\repos\\Bai_Slide_1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{20BD7BE4-004C-42D2-A533-0C60B3D35F59}|Bai_Slide_5\\Bai_Slide_5.csproj|c:\\users\\doant\\source\\repos\\bai_slide_1\\bai_slide_5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20BD7BE4-004C-42D2-A533-0C60B3D35F59}|Bai_Slide_5\\Bai_Slide_5.csproj|solutionrelative:bai_slide_5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20BD7BE4-004C-42D2-A533-0C60B3D35F59}|Bai_Slide_5\\Bai_Slide_5.csproj|c:\\users\\doant\\source\\repos\\bai_slide_1\\bai_slide_5\\matran.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20BD7BE4-004C-42D2-A533-0C60B3D35F59}|Bai_Slide_5\\Bai_Slide_5.csproj|solutionrelative:bai_slide_5\\matran.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEC46B81-6BC6-473B-8A23-F3C6DD36330F}|Bai_Slide_4\\Bai_Slide_4.csproj|c:\\users\\doant\\source\\repos\\bai_slide_1\\bai_slide_4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AEC46B81-6BC6-473B-8A23-F3C6DD36330F}|Bai_Slide_4\\Bai_Slide_4.csproj|solutionrelative:bai_slide_4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEC46B81-6BC6-473B-8A23-F3C6DD36330F}|Bai_Slide_4\\Bai_Slide_4.csproj|c:\\users\\doant\\source\\repos\\bai_slide_1\\bai_slide_4\\mang1chieu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AEC46B81-6BC6-473B-8A23-F3C6DD36330F}|Bai_Slide_4\\Bai_Slide_4.csproj|solutionrelative:bai_slide_4\\mang1chieu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63866BEE-4769-4EE5-94B9-BF73ECE03DD2}|Bai_Slide_3\\Bai_Slide_3.csproj|c:\\users\\doant\\source\\repos\\bai_slide_1\\bai_slide_3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63866BEE-4769-4EE5-94B9-BF73ECE03DD2}|Bai_Slide_3\\Bai_Slide_3.csproj|solutionrelative:bai_slide_3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63866BEE-4769-4EE5-94B9-BF73ECE03DD2}|Bai_Slide_3\\Bai_Slide_3.csproj|c:\\users\\doant\\source\\repos\\bai_slide_1\\bai_slide_3\\diem2d.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63866BEE-4769-4EE5-94B9-BF73ECE03DD2}|Bai_Slide_3\\Bai_Slide_3.csproj|solutionrelative:bai_slide_3\\diem2d.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MaTran.cs",
+              "DocumentMoniker": "C:\\Users\\doant\\source\\repos\\Bai_Slide_1\\Bai_Slide_5\\MaTran.cs",
+              "RelativeDocumentMoniker": "Bai_Slide_5\\MaTran.cs",
+              "ToolTip": "C:\\Users\\doant\\source\\repos\\Bai_Slide_1\\Bai_Slide_5\\MaTran.cs",
+              "RelativeToolTip": "Bai_Slide_5\\MaTran.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAYwGEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T09:41:34.109Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\doant\\source\\repos\\Bai_Slide_1\\Bai_Slide_5\\Program.cs",
+              "RelativeDocumentMoniker": "Bai_Slide_5\\Program.cs",
+              "ToolTip": "C:\\Users\\doant\\source\\repos\\Bai_Slide_1\\Bai_Slide_5\\Program.cs",
+              "RelativeToolTip": "Bai_Slide_5\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T09:41:12.324Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Mang1Chieu.cs",
+              "DocumentMoniker": "C:\\Users\\doant\\source\\repos\\Bai_Slide_1\\Bai_Slide_4\\Mang1Chieu.cs",
+              "RelativeDocumentMoniker": "Bai_Slide_4\\Mang1Chieu.cs",
+              "ToolTip": "C:\\Users\\doant\\source\\repos\\Bai_Slide_1\\Bai_Slide_4\\Mang1Chieu.cs",
+              "RelativeToolTip": "Bai_Slide_4\\Mang1Chieu.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADEAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T09:28:59.999Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\doant\\source\\repos\\Bai_Slide_1\\Bai_Slide_4\\Program.cs",
+              "RelativeDocumentMoniker": "Bai_Slide_4\\Program.cs",
+              "ToolTip": "C:\\Users\\doant\\source\\repos\\Bai_Slide_1\\Bai_Slide_4\\Program.cs",
+              "RelativeToolTip": "Bai_Slide_4\\Program.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAwwCoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T09:28:26.379Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Diem2D.cs",
+              "DocumentMoniker": "C:\\Users\\doant\\source\\repos\\Bai_Slide_1\\Bai_Slide_3\\Diem2D.cs",
+              "RelativeDocumentMoniker": "Bai_Slide_3\\Diem2D.cs",
+              "ToolTip": "C:\\Users\\doant\\source\\repos\\Bai_Slide_1\\Bai_Slide_3\\Diem2D.cs",
+              "RelativeToolTip": "Bai_Slide_3\\Diem2D.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAA6wCkAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T09:22:46.971Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\doant\\source\\repos\\Bai_Slide_1\\Bai_Slide_3\\Program.cs",
+              "RelativeDocumentMoniker": "Bai_Slide_3\\Program.cs",
+              "ToolTip": "C:\\Users\\doant\\source\\repos\\Bai_Slide_1\\Bai_Slide_3\\Program.cs",
+              "RelativeToolTip": "Bai_Slide_3\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABQAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T09:19:44.161Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

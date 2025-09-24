@@ -1,0 +1,7 @@
+C:\Users\doant\source\repos\BT_OOP_1\BT_OOP_1\obj\Debug\BT_OOP_1.csproj.AssemblyReference.cache
+C:\Users\doant\source\repos\BT_OOP_1\BT_OOP_1\obj\Debug\BT_OOP_1.csproj.CoreCompileInputs.cache
+C:\Users\doant\source\repos\BT_OOP_1\BT_OOP_1\bin\Debug\BT_OOP_1.exe.config
+C:\Users\doant\source\repos\BT_OOP_1\BT_OOP_1\bin\Debug\BT_OOP_1.exe
+C:\Users\doant\source\repos\BT_OOP_1\BT_OOP_1\bin\Debug\BT_OOP_1.pdb
+C:\Users\doant\source\repos\BT_OOP_1\BT_OOP_1\obj\Debug\BT_OOP_1.exe
+C:\Users\doant\source\repos\BT_OOP_1\BT_OOP_1\obj\Debug\BT_OOP_1.pdb

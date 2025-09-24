@@ -1,0 +1,11 @@
+C:\Users\doant\source\repos\Lesson4\Lesson4\obj\Debug\Lesson4.csproj.AssemblyReference.cache
+C:\Users\doant\source\repos\Lesson4\Lesson4\obj\Debug\Lesson4.Properties.Resources.resources
+C:\Users\doant\source\repos\Lesson4\Lesson4\obj\Debug\Lesson4.csproj.GenerateResource.cache
+C:\Users\doant\source\repos\Lesson4\Lesson4\obj\Debug\Lesson4.csproj.CoreCompileInputs.cache
+C:\Users\doant\source\repos\Lesson4\Lesson4\obj\Debug\Lesson4.Form.resources
+C:\Users\doant\source\repos\Lesson4\Lesson4\bin\Debug\Lesson4.exe.config
+C:\Users\doant\source\repos\Lesson4\Lesson4\bin\Debug\Lesson4.exe
+C:\Users\doant\source\repos\Lesson4\Lesson4\bin\Debug\Lesson4.pdb
+C:\Users\doant\source\repos\Lesson4\Lesson4\obj\Debug\Lesson4.exe
+C:\Users\doant\source\repos\Lesson4\Lesson4\obj\Debug\Lesson4.pdb
+C:\Users\doant\source\repos\Lesson4\Lesson4\obj\Debug\Lesson4.exe.config
